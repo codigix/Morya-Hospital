@@ -73,6 +73,168 @@
     display: none !important;
   }
 
+  .bannerslider {
+    /* padding: 100px 0 0 0; */
+    height: 300px;
+  }
+
+  .bannerslider .swiper-slider-block {
+    /* display: block; */
+    margin-top: 20px;
+  }
+
+  .bannerslider .swiper-wrapper {
+
+    height: 300px;
+  }
+
+  .bannerslider .swiper-slider-content h1 {
+    font-size: 26px;
+    line-height: 25px;
+  }
+
+  .bannerslider .swiper-slider-content {
+    padding: 16px 20px;
+  }
+
+  .bannerslider .swiper-slider-content p {
+    font-size: 14px;
+  }
+
+  .bannerslider .swiper-slider-image {
+    width: 90%;
+  }
+
+  .service-new {
+    margin-top: -15px;
+  }
+
+  .facilitiesswiper .swiper-slide {
+    width: 100%;
+  }
+
+  .staff {
+    float: left;
+    width: 227px;
+  }
+
+  .facilitiescontdleft {
+    width: 35%;
+  }
+
+  .facilityrightblock h3 {
+    line-height: 30px;
+  }
+
+  .event-caption h3 {
+    line-height: 24px;
+  }
+
+  .aboutuspage .span8 {
+    width: 100% !important;
+
+  }
+
+  .aboutuspage .span4 {
+    width: 95% !important;
+
+  }
+
+  .abouthospitalblock {
+    display: block;
+  }
+
+  .abouleft {
+    width: 95%;
+  }
+
+  .aboutright {
+    width: 95%;
+  }
+
+  .serviceblock {
+    width: 44%;
+  }
+
+  .Servicesintroblock {
+    display: block;
+  }
+
+  .Servicesintrocontent {
+    width: 100%;
+  }
+
+  .Servicesintroimg {
+    width: 94%;
+  }
+
+  .Servicesdetailblock {
+    height: auto;
+  }
+
+  .Servicessymptomsblock {
+    display: block;
+  }
+
+  .Servicesymptomsimg {
+    width: 94%;
+  }
+
+  .Servicessymptomscontent {
+    width: 100%;
+  }
+
+  .Serviceswhychooselist {
+    display: block;
+  }
+
+  .Serviceswhychooseblock {
+    width: 100%;
+  }
+
+  .Serviceswhychooseimg {
+    width: 94%;
+  }
+
+  .faqblockright {
+    width: 90%;
+  }
+
+  .Servicesdetailblock {
+    height: 400px !important;
+  }
+
+  .gallery-tabs .tab-content>div {
+    margin-left: 10px;
+  }
+
+  .info .right {
+    line-height: 16px;
+  }
+
+  .blog-card {
+    width: 42%;
+    height: 510px;
+    margin-right: 15px;
+  }
+
+  .innerpagebannertitle h1 {
+    font-size: 30px;
+  }
+
+  .blogcontainerleft {
+    position: relative;
+    width: 91%;
+  }
+
+  .blogcontainerright {
+    width: auto;
+  }
+
+  .ctasection {
+    width: auto;
+  }
+
 }
 
 @media (max-width: 767px) {
@@ -1572,6 +1734,7 @@
 
   body {
     overflow-x: hidden;
+    padding: 100px 0 0 0;
   }
 
   .row {
@@ -2181,7 +2344,7 @@
   }
 
   .message {
-    width: 476px;
+    width: 93%;
   }
 
   .sec:after {
@@ -2198,7 +2361,7 @@
   }
 
   .get-in {
-    width: 228px;
+    width: 91%;
   }
 
   .social {
@@ -2774,7 +2937,7 @@
   .service {
     margin-bottom: 20px;
     margin-left: 2%;
-    width: 48%;
+    width: 46%;
     position: relative;
   }
 
@@ -2801,6 +2964,7 @@
 
   .event-caption>span {
     font-size: 11px;
+    line-height: 20px;
   }
 
   .event-desc {
@@ -2831,7 +2995,7 @@
 
   .staff {
     float: left;
-    width: 227px;
+    width: 100%;
   }
 
   .why-us dd {
@@ -2998,6 +3162,7 @@
 @media (max-width: 767px) {
   body {
     overflow-x: hidden;
+
   }
 
   .navbar-fixed-top,
@@ -4379,8 +4544,15 @@
 
   .responsive-header>span {
     float: right;
-    margin: 27px 20px 0 0;
+    /* margin: 27px 20px 0 0; */
     width: 10%;
+    top: 15px;
+    font-size: 21px;
+    padding: 5px 10px;
+  }
+
+  .responsive-header>ul {
+    top: 65px;
   }
 }
 
@@ -4788,7 +4960,7 @@
 
 @media (max-width: 979px) {
   body {
-    padding-top: 0;
+    /* padding-top: 100px; */
   }
 
   .navbar-fixed-top,
