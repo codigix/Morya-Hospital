@@ -6,6 +6,15 @@ const path = require('path');
 
 const root = path.resolve(__dirname, '..');
 const port = process.env.PORT || 5501;
+
+// keep sitemap.xml in step with data/blogs.json while developing (adds new blogs only)
+{
+  const sitemap = require('./update-sitemap-dynamic');
+  const sync = () => { try { sitemap.build(); } catch (e) { console.error('Sitemap update failed:', e.message); } };
+  sync();
+  let timer;
+  fs.watch(sitemap.BLOGS, () => { clearTimeout(timer); timer = setTimeout(sync, 300); });
+}
 const types = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript',
   '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg',

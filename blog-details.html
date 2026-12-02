@@ -678,6 +678,9 @@
         }
 
         function showNotFound(msg) {
+            // any unknown /name.html reaches this page, so keep it out of search results
+            const robots = document.querySelector('meta[name="robots"]');
+            if (robots) robots.setAttribute('content', 'noindex, nofollow');
             document.getElementById('bannerTitle').innerText = 'Blog Not Found';
             document.getElementById('breadcrumbTitle').innerText = 'Not Found';
             document.getElementById('blogContainerLeft').innerHTML = `
