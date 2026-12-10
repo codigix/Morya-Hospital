@@ -1,0 +1,16 @@
+{
+  "name": "morya-hospital-website",
+  "version": "1.0.0",
+  "description": "Moraya Multispeciality Charitable Hospital Website",
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "sitemap": "node scripts/update-sitemap-dynamic.js",
+    "sitemap:watch": "node scripts/update-sitemap-dynamic.js --watch"  },
+  "keywords": [
+    "hospital",
+    "blogs",
+    "pcmc"
+  ],
+  "author": "Codigix",
+  "license": "ISC"
+}

@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags (Dynamically updated by JS) -->
+    <title id="metaTitle">Blog Details | Moraya Hospital Chinchwad</title>
+    <meta name="description" id="metaDescription"
+        content="Read healthcare articles from Moraya Multispeciality Charitable Hospital Chinchwad.">
+    <meta name="keywords" id="metaKeywords" content="Moraya Hospital blog, healthcare PCMC, health articles Chinchwad">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" id="canonicalLink"
+        href="https://morayamultispecialitycharitablehospital.com/blog-details.html">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" id="ogTitle" content="Blog Details | Moraya Hospital Chinchwad">
+    <meta property="og:description" id="ogDescription"
+        content="Read healthcare articles from Moraya Multispeciality Charitable Hospital Chinchwad.">
+    <meta property="og:url" id="ogUrl" content="https://morayamultispecialitycharitablehospital.com/blog-details.html">
+    <meta property="og:image" id="ogImage"
+        content="https://morayamultispecialitycharitablehospital.com/img/resource/slider4.webp">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" id="twitterTitle" content="Blog Details | Moraya Hospital Chinchwad">
+    <meta name="twitter:description" id="twitterDescription"
+        content="Read healthcare articles from Moraya Multispeciality Charitable Hospital Chinchwad.">
+    <meta name="twitter:image" id="twitterImage"
+        content="https://morayamultispecialitycharitablehospital.com/img/resource/slider4.webp">
+
+    <!-- CSS STYLES -->
+    <link href="css/common.css" rel="stylesheet">
+    <link href="font-awesome/css/font-awesome.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/blue.css" title="blue" />
+    <link rel="alternate stylesheet" type="text/css" href="css/chocolate.css" title="chocolate" />
+    <link rel="alternate stylesheet" type="text/css" href="css/indianred.css" title="indianred" />
+    <link rel="alternate stylesheet" type="text/css" href="css/darkorange.css" title="darkorange" />
+    <link rel="alternate stylesheet" type="text/css" href="css/darkbrown.css" title="darkbrown" />
+    <link rel="alternate stylesheet" type="text/css" href="css/darkgray.css" title="darkgray" />
+    <link rel="alternate stylesheet" type="text/css" href="css/lagoon.css" title="lagoon" />
+    <link rel="alternate stylesheet" type="text/css" href="css/lagoon2.css" title="lagoon2" />
+    <link rel="alternate stylesheet" type="text/css" href="css/lagoon3.css" title="lagoon3" />
+    <link rel="alternate stylesheet" type="text/css" href="css/orange.css" title="orange" />
+    <link rel="alternate stylesheet" type="text/css" href="css/purple.css" title="purple" />
+    <link rel="alternate stylesheet" type="text/css" href="css/red.css" title="red" />
+    <link rel="alternate stylesheet" type="text/css" href="css/red-fam.css" title="red-fam" />
+    <link rel="alternate stylesheet" type="text/css" href="css/slate-blue.css" title="slate-blue" />
+    <link rel="alternate stylesheet" type="text/css" href="css/wooden.css" title="wooden" />
+    <link href="css/responsive.css" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- SCRIPTS -->
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/styleswitcher.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/camera/jquery.easing.1.3.js"></script>
+    <script type="text/javascript" src="js/camera/camera.min.js"></script>
+    <script type="text/javascript" src="js/jquery.tinycarousel.min.js"></script>
+    <script type="text/javascript" src="js/html5lightbox.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+    <script type="text/javascript" src="js/jquery.jigowatt.js"></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K3FG8WTNB6"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-K3FG8WTNB6');
+    </script>
+    <meta name="google-site-verification" content="dJO2wB4EBdv8sPdFK1d9H9meclP290i9NQmoXFd6PG8" />
+
+    <style>
+        .blog-loading {
+            padding: 80px 20px;
+            text-align: center;
+            font-size: 18px;
+            color: #666;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #0088cc;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px auto;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .blog-not-found {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .blog-not-found h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background: #0088cc;
+            color: #fff !important;
+            padding: 10px 25px;
+            border-radius: 4px;
+            margin-top: 15px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="theme-layout">
+        <header>
+            <div class="header-top">
+                <div class="container">
+                    <div class="header-left">
+                        <ul>
+                            <li><a href="mailto:amfmoraya@gmail.com" title=""><i class="theme-icon email"></i>
+                                    amfmoraya@gmail.com</a></li>
+                            <li><a href="tel:020-67306500" title=""><i class="theme-icon phone"></i> 020-67306500</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="header-right">
+                        <ul>
+                            <li><a href="" title=""><i class="theme-icon clock"></i> 24 Hours</a></li>
+                            <li><a href="https://www.facebook.com/people/Morya-Hospital/61579387655935/" title=""><img
+                                        src="img/resource/fb.webp" alt="facebook"> </a></li>
+                            <li><a href="https://www.instagram.com/morayahospital_chinchwad/" title=""><img
+                                        src="img/resource/insta.webp" alt="instagram"> </a></li>
+                            <li><a href="https://www.youtube.com/@MorayaHospital-chinchwad" title=""><img
+                                        src="img/resource/youtube.webp" alt="youtube"> </a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="logo">
+                    <a href="https://morayamultispecialitycharitablehospital.com/" title=""><img
+                            src="img/resource/logo.webp" alt="logo" /></a>
+                </div>
+
+                <div id="menu">
+                    <ul>
+                        <li><a href="https://morayamultispecialitycharitablehospital.com/" title="">Home</a></li>
+                        <li><a href="#">About Hospital</a>
+                            <ul>
+                                <li><a href="profile.html" title="">Hospital Profile</a></li>
+                                <li><a href="facilities.html" title="">Facilities</a></li>
+                                <li><a href="social-responsibilities.html" title="">Social Services</a></li>
+                                <li><a href="img/resource/Moraya-multispeciality-hospital-r-Profile-List.pdf"
+                                        title="">Doctors </a></li>
+                                <li><a href="img/resource/insurance.pdf" download="NewFilename.pdf" title="">Health
+                                        Insurance Coverage</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="treatments.html" title="">Treatments</a></li>
+                        <li><a href="gallery.html" title="">Gallery</a></li>
+                        <li><a href="#" title="">Contact Us</a>
+                            <ul>
+                                <li><a href="contact.html" title="">Contact Details</a></li>
+                                <!-- <li><a href="google360view.html" title="">Google 360 View Of Hospital</a></li> -->
+                            </ul>
+                        </li>
+                        <li><a href="blog.html" title="">Blog</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <div class="responsive-header">
+            <div class="responsive-logo">
+                <a href="#" title=""><img src="img/resource/logo.webp" alt="logo" /></a>
+            </div>
+            <span><i class="icon-align-justify"></i></span>
+            <ul>
+                <li><a href="https://morayamultispecialitycharitablehospital.com/" title="">Home</a></li>
+                <li><a href="#" title="">About Hospital <i class="fa fa-angle-double-down"></i></a>
+                    <ul>
+                        <li><a href="profile.html" title="">Hospital Profile</a></li>
+                        <li><a href="facilities.html" title="">Facilities</a></li>
+                        <li><a href="social-responsibilities.html" title="">Social Services</a></li>
+                        <li><a href="img/resource/Moraya-multispeciality-hospital-r-Profile-List.pdf" title="">Doctors</a></li>
+                        <li><a href="img/resource/insurance.pdf" download="NewFilename.pdf" title="">Health Insurance
+                                Coverage</a></li>
+                    </ul>
+                </li>
+                <li><a href="treatments.html" title="">Treatments</a></li>
+                <li><a href="facilities.html" title="">Facilities</a></li>
+                <li><a href="gallery.html" title="">Gallery</a></li>
+                <li><a href="#" title="">Contact Us</a>
+                    <ul>
+                        <li><a href="contact.html" title="">Contact Details</a></li>
+                        <li><a href="google360view.html" title="">Google 360 View of Hospital</a></li>
+                    </ul>
+                </li>
+                <li><a href="blog.html" title="">Blog</a></li>
+            </ul>
+        </div>
+
+        <!-- Banner Section -->
+        <section id="mainSection">
+            <div class="innerpagebanner" id="bannerContainer"
+                style="background: url(img/resource/ot.webp) no-repeat 100%;">
+                <div class="container">
+                    <div class="innerpagebannertitle">
+                        <h1 id="bannerTitle">Loading Blog Details...</h1>
+                        <ul>
+                            <li><a href="https://morayamultispecialitycharitablehospital.com/"> Home </a></li>
+                            <li> >> </li>
+                            <li><a href="blog.html"> Blog </a></li>
+                            <li> >> </li>
+                            <li id="breadcrumbTitle">Loading...</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Details Section -->
+            <section class="service-wos cols">
+                <div class="container">
+                    <div class="bloggridsinglepage">
+                        <div class="blogcontainerleft" id="blogContainerLeft">
+                            <div id="blogLoading" class="blog-loading">
+                                <div class="spinner"></div>
+                                Loading blog details from JSON...
+                            </div>
+                            <div id="blogContentWrapper" style="display: none;">
+                                <img id="featuredImage" alt="Blog Image" src="img/resource/slider4.webp">
+                                <div class="blog-content">
+                                    <ul class="bloginfo">
+                                        <li><i class="theme-icon calender"></i><span id="blogDate"></span></li>
+                                        <li><i class="theme-icon user"></i><span id="blogAuthor">Author</span></li>
+                                        <li><i class="theme-icon category"></i><span id="blogCategory">Healthcare</span>
+                                        </li>
+                                    </ul>
+                                    <div id="articleBody"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="blogcontainerright">
+                            <div class="recent-posts">
+                                <h2>Recent Blogs</h2>
+                                <div class="recent-postsblock">
+                                    <ul id="recentBlogsList">
+                                        <li>Loading recent blogs...</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <div class="FAQSection" id="faqSection" style="display: none;">
+                <div class="container">
+                    <div class="faqblock faqblogpage">
+                        <div class="servicedetailtitle">
+                            <h2>Frequently Asked Questions</h2>
+                        </div>
+                        <p>Quick information to help patients understand our services and facilities.</p>
+                        <div class="faqblockright">
+                            <dl class="accordions" id="faqAccordion"></dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ctasection" style="text-align: center;">
+                <div class="container">
+                    <h3>If you suspect health issues in your child or family member, early consultation with specialists
+                        can make a life-changing difference.</h3>
+                    <br>
+                    <p><b> Visit Us: </b>Moraya Multispeciality Charitable Hospital, Chinchwad, PCMC</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="cols"></section>
+
+    <footer>
+        <div class="container">
+            <div class="widget">
+                <h3 class="footer-title">Quick <span>Menu</span></h3>
+                <div class="quick-menu">
+                    <ul>
+                        <li><a href="https://morayamultispecialitycharitablehospital.com/" title="">HOME</a></li>
+                        <li><a href="profile.html" title="">HOSPITAL PROFILE</a></li>
+                        <li><a href="facilities.html" title="">FACILITIES</a></li>
+                        <li><a href="social-responsibilities.html" title="">SOCIAL SERVICES</a></li>
+                        <li><a href="doctors-list.html" title="">DOCTORS</a></li>
+                        <li><a href="health-insurance.html" title="">HEALTH INSURANCE COVERAGE</a></li>
+                        <li><a href="treatments.html" title="">TREATMENTS</a> </li>
+                        <li><a href="gallery.html" title="">GALLERY</a></li>
+                        <li><a href="contact.html" title="">CONTACT</a></li>
+                        <li><a href="blog.html" title="">Blog</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="footer-title">Our <span>Location</span></h3>
+                <div class="location">
+                    <p><img src="img/resource/f-logo.webp" alt="logo" />Chinchwadgaon, Pune</p>
+                    <ul>
+                        <li><i class="theme-icon email"></i><span class="source">by e-mail;</span> <span
+                                class="detail"><a href="mailto:amfmoraya@gmail.com"
+                                    title="">amfmoraya@gmail.com</a></span> </li>
+                        <li><i class="theme-icon phone"></i><span class="source">by phone;</span> <span
+                                class="detail"><a href="tel:020-67306500" title="">020-67306500</a></span> </li>
+                        <li><i class="theme-icon home"></i><span class="source">Address;</span> <span class="detail"><a
+                                    href="#" title="">Power House Chowk, Pimpri Chinchwad Link Road, Opp. PMT Bus Stop,
+                                    Pimpri, Gandhi Peth, Prabhat Colony, Chinchwad Gaon, Chinchwad, Pimpri-Chinchwad,
+                                    Maharashtra 411033</a></span> </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="footer-title">Google <span>Location</span></h3>
+                <div class="contact-form">
+                    <div id="message"></div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15123.224665930848!2d73.78213382860942!3d18.62778613749773!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x81c2e85c40012441!2sMoraya+Multispeciality+Hospital!5e0!3m2!1sen!2sin!4v1545073957573"
+                        width="100" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="footer-title">Recent <span>From Google</span></h3>
+                <p>Ashwin Medical Foundation's - Moraya Multispeciality Charitable Hospital </p>
+                <div class="flickr-images">
+                    <a href="#"><img src="img/resource/1z.webp" alt="Affordable healthcare near me in Chinchwad" /></a>
+                    <a href="#"><img src="img/resource/2z.webp" alt="Best affordable hospital near me" /></a>
+                    <a href="#"><img src="img/resource/3z.webp" alt="Low cost healthcare services near me" /></a>
+                    <a href="#"><img src="img/resource/4z.webp" alt="Budget-friendly hospital in Chinchwad" /></a>
+                    <a href="#"><img src="img/resource/5z.webp" alt="Affordable medical treatment near me" /></a>
+                    <a href="#"><img src="img/resource/6z.webp"
+                            alt="Cost-effective healthcare services in Chinchwad" /></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </footer>
+
+    <div class="bottom-footer">
+        <div class="container">
+            <p>@ All Rights Reserved by Moraya Multispeciality Charitable Hospital | Website Designed by <a
+                    href="https://codigix.co/" target="_blank" title="">Codigix infotech Pvt Ltd</a></p>
+            <div class="footer-social-icons">
+
+                <ul>
+                    <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="img/resource/Moraya-Patient-Consent-Form.pdf" target="_blank">Patient Consent
+                            Form</a></li>
+                </ul>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Theme Colors Panel -->
+    <div class="side-panel">
+        <h3>Theme Colors</h3>
+        <div class="colors">
+            <a href="#" class="color1" onclick="setActiveStyleSheet('blue'); return false;"></a>
+            <a href="#" class="color2" onclick="setActiveStyleSheet('chocolate'); return false;"></a>
+            <a href="#" class="color3" onclick="setActiveStyleSheet('indianred'); return false;"></a>
+            <a href="#" class="color4" onclick="setActiveStyleSheet('darkorange'); return false;"></a>
+            <a href="#" class="color5" onclick="setActiveStyleSheet('darkbrown'); return false;"></a>
+            <a href="#" class="color6" onclick="setActiveStyleSheet('darkgray'); return false;"></a>
+            <a href="#" class="color7" onclick="setActiveStyleSheet('lagoon'); return false;"></a>
+            <a href="#" class="color8" onclick="setActiveStyleSheet('lagoon2'); return false;"></a>
+            <a href="#" class="color9" onclick="setActiveStyleSheet('lagoon3'); return false;"></a>
+            <a href="#" class="color10" onclick="setActiveStyleSheet('orange'); return false;"></a>
+            <a href="#" class="color11" onclick="setActiveStyleSheet('purple'); return false;"></a>
+            <a href="#" class="color12" onclick="setActiveStyleSheet('red'); return false;"></a>
+            <a href="#" class="color13" onclick="setActiveStyleSheet('red-fam'); return false;"></a>
+            <a href="#" class="color14" onclick="setActiveStyleSheet('slate-blue'); return false;"></a>
+            <a href="#" class="color15" onclick="setActiveStyleSheet('wooden'); return false;"></a>
+        </div>
+        <h3>Layout Styles</h3>
+        <div class="layout-buttons">
+            <a class="boxed-style" title="">BOXED</a>
+            <a class="full-style" title="">WIDESCREEN</a>
+        </div>
+    </div>
+
+    <!-- Dynamic Blog Loader Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Get slug or id from URL: ?slug=xyz or ?id=xyz
+            const urlParams = new URLSearchParams(window.location.search);
+            let slug = urlParams.get('slug') || urlParams.get('id');
+            if (!slug) {
+                const m = window.location.pathname.match(/\/([^\/]+)\.html$/);
+                if (m && m[1] !== "blog-details") slug = decodeURIComponent(m[1]);
+            }
+
+            // If empty, default to the first blog
+            fetch('data/blogs.json')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Could not load blogs data');
+                    }
+                    return response.json();
+                })
+                .then(blogs => {
+                    if (!blogs || blogs.length === 0) {
+                        showNotFound('No blog posts available.');
+                        return;
+                    }
+
+                    // Populate recent blogs sidebar
+                    renderRecentBlogs(blogs);
+
+                    // Find matching blog
+                    let blog;
+                    if (slug) {
+                        // Normalize slug (handle with or without .html)
+                        const normalizedSlug = slug.toLowerCase().replace(/\.html$/, '');
+                        blog = blogs.find(b => {
+                            const bSlug = (b.slug || '').toLowerCase().replace(/\.html$/, '');
+                            const bId = (b.id || '').toLowerCase();
+                            return bSlug === normalizedSlug || bId === normalizedSlug;
+                        });
+                    }
+
+                    // Default to first blog if no slug given
+                    if (!blog && !slug) {
+                        blog = blogs[0];
+                    }
+
+                    if (!blog) {
+                        showNotFound('The requested blog article was not found.');
+                        return;
+                    }
+
+                    renderBlogDetail(blog);
+                    const cleanSlug = (blog.slug || blog.id).replace(/\.html$/, "");
+                    if (location.protocol !== "file:") history.replaceState(null, "", "/" + encodeURIComponent(cleanSlug) + ".html");
+                })
+                .catch(err => {
+                    console.error('Error fetching blogs:', err);
+                    showNotFound('Failed to load blog details. Please refresh or try again later.');
+                });
+        });
+
+        function renderBlogDetail(blog) {
+            // Update Page Title and Meta Tags
+            const title = blog.title || 'Blog Details';
+            const metaTitle = blog.metaTitle || (title + ' | Moraya Hospital Chinchwad');
+            const metaDesc = blog.metaDescription || blog.excerpt || '';
+            const keywords = blog.keywords || '';
+
+            document.title = metaTitle;
+            const metaTitleEl = document.getElementById('metaTitle');
+            if (metaTitleEl) metaTitleEl.innerText = metaTitle;
+
+            const metaDescEl = document.getElementById('metaDescription');
+            if (metaDescEl) metaDescEl.setAttribute('content', metaDesc);
+
+            const metaKwEl = document.getElementById('metaKeywords');
+            if (metaKwEl) metaKwEl.setAttribute('content', keywords);
+
+            // Schema (JSON-LD): optional "schema" field in blogs.json - an object, an array of objects,
+            // or the pasted ld+json script tag text
+            const siteBase = 'https://morayamultispecialitycharitablehospital.com';
+            const pageSlug = (blog.slug || blog.id || '').replace(/\.html$/, '');
+            const pageUrl = siteBase + '/' + encodeURIComponent(pageSlug) + '.html';
+            const imgAbs = blog.image ? (/^https?:/i.test(blog.image) ? blog.image : siteBase + '/' + blog.image.replace(/^\//, '')) : '';
+            const setAttr = (id, attr, val) => { const e = document.getElementById(id); if (e && val) e.setAttribute(attr, val); };
+            setAttr('canonicalLink', 'href', pageUrl);
+            setAttr('ogTitle', 'content', metaTitle);
+            setAttr('ogDescription', 'content', metaDesc);
+            setAttr('ogUrl', 'content', pageUrl);
+            setAttr('ogImage', 'content', imgAbs);
+            setAttr('twitterTitle', 'content', metaTitle);
+            setAttr('twitterDescription', 'content', metaDesc);
+            setAttr('twitterImage', 'content', imgAbs);
+
+            injectSchema(blog.schema && (typeof blog.schema !== 'string' || blog.schema.trim()) ? blog.schema : {
+                '@context': 'https://schema.org',
+                '@type': 'MedicalArticle',
+                headline: title,
+                description: metaDesc,
+                image: imgAbs,
+                author: { '@type': 'Organization', name: 'Moraya Multispeciality Charitable Hospital' },
+                publisher: { '@type': 'Organization', name: 'Moraya Multispeciality Charitable Hospital' },
+                mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl }
+            });
+
+            // Banner
+            const bannerContainer = document.getElementById('bannerContainer');
+            if (bannerContainer && blog.bannerBg) {
+                bannerContainer.style.background = `url(${blog.bannerBg}) no-repeat 100%`;
+            }
+            document.getElementById('bannerTitle').innerText = blog.bannerTitle || title;
+            document.getElementById('breadcrumbTitle').innerText = blog.breadcrumbTitle || (blog.slug || blog.id || title).replace(/\.html$/, '');
+
+            // Featured Image
+            const imgEl = document.getElementById('featuredImage');
+            imgEl.src = blog.image || 'img/resource/slider4.webp';
+            imgEl.alt = blog.imageAlt || title;
+
+            // Metadata info
+            document.getElementById('blogDate').innerText = blog.date || '';
+            document.getElementById('blogAuthor').innerText = blog.author || 'Author';
+            document.getElementById('blogCategory').innerText = blog.category || 'Healthcare';
+
+            // Content
+            // The heading is shown in the banner only, so drop any leading <h1> from the article body
+            // and use its text as the blog title in the banner
+            let bodyHtml = blog.content || '<p>' + (blog.excerpt || '') + '</p>';
+            const h1Match = bodyHtml.match(/^\s*<h1[^>]*>([\s\S]*?)<\/h1>\s*/i);
+            if (h1Match) {
+                const tmp = document.createElement('div');
+                tmp.innerHTML = h1Match[1];
+                const h1Text = tmp.textContent.trim();
+                if (h1Text) document.getElementById('bannerTitle').innerText = h1Text;
+                bodyHtml = bodyHtml.slice(h1Match[0].length);
+            }
+            document.getElementById('articleBody').innerHTML = bodyHtml;
+
+            // Some blogs repeat the title as their first heading (an <h2>, or a heading inside a wrapper div).
+            // The title is already shown above, so drop that first heading when it matches the title.
+            (function removeDuplicateTitle() {
+                const norm = s => (s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+                const words = s => new Set(norm(s).split(' ').filter(w => w.length > 2));
+                const titles = [blog.title, blog.bannerTitle, document.getElementById('bannerTitle').innerText].filter(Boolean);
+                const first = document.getElementById('articleBody').querySelector('h1, h2, h3');
+                if (!first) return;
+                const fw = words(first.textContent);
+                if (!fw.size) return;
+                const same = titles.some(t => {
+                    const tw = words(t);
+                    if (!tw.size) return false;
+                    let common = 0;
+                    fw.forEach(w => { if (tw.has(w)) common++; });
+                    return common / Math.min(fw.size, tw.size) >= 0.8;
+                });
+                if (!same) return;
+                const parent = first.parentElement;
+                first.remove();
+                // remove a wrapper that only held the heading
+                if (parent && parent.id !== 'articleBody' && !parent.textContent.trim() && !parent.querySelector('img, iframe, video')) parent.remove();
+            })();
+
+            // Any FAQ written inside the article body is moved out into the separate FAQ section
+            const faqList = (Array.isArray(blog.faqs) ? blog.faqs : []).slice();
+            const bodyEl = document.getElementById('articleBody');
+            const faqHeading = Array.from(bodyEl.children).find(el =>
+                /^H[1-6]$/.test(el.tagName) && /\bfaqs?\b|frequently asked/i.test(el.textContent));
+            if (faqHeading) {
+                const level = parseInt(faqHeading.tagName[1], 10);
+                const nodes = [];
+                let n = faqHeading.nextElementSibling;
+                while (n && !(/^H[1-6]$/.test(n.tagName) && parseInt(n.tagName[1], 10) <= level)) {
+                    nodes.push(n);
+                    n = n.nextElementSibling;
+                }
+                let cur = null;
+                nodes.forEach(el => {
+                    const isQ = /^H[1-6]$/.test(el.tagName) || /^\s*(Q[\d.:)\s]|\d+[.)]\s).*\?\s*$/i.test(el.textContent) || (el.tagName === 'P' && el.children.length === 1 && el.firstElementChild.tagName === 'STRONG' && /\?\s*$/.test(el.textContent));
+                    if (isQ) {
+                        cur = { question: el.textContent.replace(/^\s*(Q?\d*[.:)]\s*)/i, '').trim(), answer: '' };
+                        faqList.push(cur);
+                    } else if (cur) {
+                        cur.answer += (cur.answer ? ' ' : '') + el.textContent.trim().replace(/^\s*A[.:)]\s*/i, '');
+                    }
+                });
+                nodes.forEach(el => el.remove());
+                faqHeading.remove();
+            }
+
+            // Remove duplicate questions (same FAQ in both the article body and the faqs array)
+            const seenFaq = new Set();
+            for (let i = 0; i < faqList.length; i++) {
+                const key = (faqList[i].question || '').toLowerCase().replace(/^\s*(q?\d+[.:)]\s*)/, '').replace(/[^a-z0-9]+/g, ' ').trim();
+                if (seenFaq.has(key)) { faqList.splice(i--, 1); } else { seenFaq.add(key); }
+            }
+
+            // FAQs
+            const faqSection = document.getElementById('faqSection');
+            const faqAccordion = document.getElementById('faqAccordion');
+            if (faqList.length > 0) {
+                let faqHtml = '';
+                faqList.forEach(faq => {
+                    faqHtml += `
+                        <dt><a href="javascript:void(0)"><i class="icon-arrow-right"></i> ${escapeHtml(faq.question)}</a></dt>
+                        <dd style="display: none;"><p>${escapeHtml(faq.answer)}</p></dd>
+                    `;
+                });
+                faqAccordion.innerHTML = faqHtml;
+                faqSection.style.display = 'block';
+
+                // Attach accordion toggle handlers
+                $(faqAccordion).find('dt a').on('click', function (e) {
+                    e.preventDefault();
+                    const dd = $(this).parent().next('dd');
+                    dd.slideToggle(300);
+                    $(this).find('i').toggleClass('icon-arrow-down icon-arrow-right');
+                });
+            } else {
+                faqSection.style.display = 'none';
+            }
+
+            // Hide loading, show content
+            document.getElementById('blogLoading').style.display = 'none';
+            document.getElementById('blogContentWrapper').style.display = 'block';
+        }
+
+        function injectSchema(schema) {
+            if (!schema) return;
+            let data = schema;
+            if (typeof schema === 'string') {
+                const raw = schema.replace(/<\/?script[^>]*>/gi, '').trim();
+                try { data = JSON.parse(raw); } catch (e) { console.error('Invalid blog schema JSON', e); return; }
+            }
+            const old = document.getElementById('blogSchema');
+            if (old) old.remove();
+            const el = document.createElement('script');
+            el.type = 'application/ld+json';
+            el.id = 'blogSchema';
+            el.text = JSON.stringify(data);
+            document.head.appendChild(el);
+        }
+
+        // function renderRecentBlogs(blogs) {
+        //     const listEl = document.getElementById('recentBlogsList');
+        //     let html = '';
+        //     blogs.forEach(b => {
+        //         const targetSlug = b.slug ? b.slug.replace(/\.html$/, '') : b.id;
+        //         html += `<li><a href="${blogUrl(targetSlug)}">${escapeHtml(b.title)}</a></li>`;
+        //     });
+        //     listEl.innerHTML = html;
+        // }
+
+        function renderRecentBlogs(blogs) {
+            const listEl = document.getElementById('recentBlogsList');
+            let html = '';
+
+            blogs.slice(0, 10).forEach(b => {
+                const targetSlug = b.slug ? b.slug.replace(/\.html$/, '') : b.id;
+
+                html += `<li><a href="${blogUrl(targetSlug)}">${escapeHtml(b.title)}</a></li>`;
+            });
+
+            listEl.innerHTML = html;
+        }
+
+        function showNotFound(msg) {
+            // any unknown /name.html reaches this page, so keep it out of search results
+            const robots = document.querySelector('meta[name="robots"]');
+            if (robots) robots.setAttribute('content', 'noindex, nofollow');
+            document.getElementById('bannerTitle').innerText = 'Blog Not Found';
+            document.getElementById('breadcrumbTitle').innerText = 'Not Found';
+            document.getElementById('blogContainerLeft').innerHTML = `
+                <div class="blog-not-found">
+                    <h2>Blog Post Not Found</h2>
+                    <p>${escapeHtml(msg)}</p>
+                    <a href="blog.html" class="back-btn"><i class="fa fa-arrow-left"></i> Back to All Blogs</a>
+                </div>
+            `;
+        }
+
+
+        // Address is /slug.html on the live server; Live Server/localhost has no rewrite, so use the query form there.
+        function blogUrl(slug) {
+            const local = ['localhost', '127.0.0.1'].includes(location.hostname) || location.protocol === 'file:';
+            return local ? 'blog-details.html?slug=' + encodeURIComponent(slug) : '/' + encodeURIComponent(slug) + '.html';
+        }
+        function escapeHtml(text) {
+            if (!text) return '';
+            const div = document.createElement('div');
+            div.innerText = text;
+            return div.innerHTML;
+        }
+    </script>
+</body>
+
+</html>
