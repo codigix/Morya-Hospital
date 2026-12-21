@@ -38,6 +38,29 @@ function build() {
 
   const fresh = [];
   const seen = new Set();
+
+  // services from data/services.json
+  let services = [];
+  try { services = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'services.json'), 'utf8')); } catch (e) {}
+  for (const sv of services) {
+    const slug = String(sv.slug || '').trim().replace(/\.html$/, '');
+    const key = slug.toLowerCase();
+    if (!slug || seen.has(key) || listed.has(key)) continue;
+    seen.add(key);
+    fresh.push(entry(`${BASE}/${encodeURIComponent(slug)}.html`, new Date().toISOString(), '0.80'));
+  }
+
+  // new top-level pages (*.html in the project root)
+  const SKIP = new Set(['blog-details', 'service-details', 'contact_updated', 'sitemap', 'index']);
+  for (const f of fs.readdirSync(ROOT)) {
+    if (!/\.html$/i.test(f)) continue;
+    const slug = f.replace(/\.html$/i, '');
+    const key = slug.toLowerCase();
+    if (SKIP.has(key) || /^google[0-9a-f]+$/i.test(key) || seen.has(key) || listed.has(key)) continue;
+    seen.add(key);
+    fresh.push(entry(`${BASE}/${encodeURIComponent(slug)}.html`, fs.statSync(path.join(ROOT, f)).mtime.toISOString(), '0.64'));
+  }
+
   for (const b of blogs) {
     const slug = String(b.slug || b.id || '').trim().replace(/\.html$/, '');
     const key = slug.toLowerCase();
@@ -46,11 +69,11 @@ function build() {
     fresh.push(entry(`${BASE}/${encodeURIComponent(slug)}.html`, b.lastmod || toIso(b.date) || new Date().toISOString(), '0.64'));
   }
 
-  if (!fresh.length) { console.log('sitemap.xml unchanged: every blog is already listed'); return 0; }
+  if (!fresh.length) { console.log('sitemap.xml unchanged: every page is already listed'); return 0; }
   const next = xml.replace(/\s*<\/urlset>\s*$/, '\n' + fresh.join('\n') + '\n</urlset>');
   if (next === xml) throw new Error('could not find </urlset> in sitemap.xml');
   fs.writeFileSync(SITEMAP, next, 'utf8');
-  console.log(`sitemap.xml: added ${fresh.length} new blog(s)`);
+  console.log(`sitemap.xml: added ${fresh.length} new page(s)`);
   return fresh.length;
 }
 

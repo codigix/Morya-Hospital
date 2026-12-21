@@ -1,0 +1,2 @@
+#!/bin/sh
+node scripts/update-sitemap-dynamic.js && git add sitemap.xml
