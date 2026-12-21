@@ -437,10 +437,8 @@
         });
 
 
-        // Address is /slug.html on the live server; Live Server/localhost has no rewrite, so use the query form there.
         function blogUrl(slug) {
-            // query form works on any server (no URL rewrite needed)
-            return '/blog-details.html?slug=' + encodeURIComponent(slug);
+            return '/' + encodeURIComponent(slug) + '.html';
         }
         function escapeHtml(text) {
             if (!text) return '';

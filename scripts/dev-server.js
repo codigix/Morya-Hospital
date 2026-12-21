@@ -1,11 +1,11 @@
 // Local dev server with the same URL rewrites as web.config (Live Server cannot rewrite URLs).
-// Usage: npm run dev   ->  http://localhost:5501/
+// Usage: npm run dev   ->  http://localhost:5510/
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..');
-const port = process.env.PORT || 5501;
+const port = process.env.PORT || 5510;
 
 // keep sitemap.xml in step with data/blogs.json while developing (adds new blogs only)
 {
