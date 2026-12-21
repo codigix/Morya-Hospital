@@ -466,7 +466,9 @@
 
                     renderBlogDetail(blog);
                     const cleanSlug = (blog.slug || blog.id).replace(/\.html$/, "");
-                    if (location.protocol !== "file:") history.replaceState(null, "", "/" + encodeURIComponent(cleanSlug) + ".html");
+                    const isLocal = ["localhost", "127.0.0.1"].includes(location.hostname);
+                    // Keep the ?slug= URL: rewriting to /slug.html 404s on refresh when the server has no rewrite rule.
+                    if (false) history.replaceState(null, "", "/" + encodeURIComponent(cleanSlug) + ".html");
                 })
                 .catch(err => {
                     console.error('Error fetching blogs:', err);
