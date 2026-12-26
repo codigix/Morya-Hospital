@@ -14,7 +14,7 @@ void Application_BeginRequest(object sender, EventArgs e) {
   Match m = Regex.Match(path, @"^/([^/]+)\.html$", RegexOptions.IgnoreCase);
   if (!m.Success || File.Exists(Server.MapPath(path))) return;
   string slug = m.Groups[1].Value;
-  if (InJson("services.json", slug)) Context.RewritePath("~/service-details.html", false);
-  else if (InJson("blogs.json", slug)) Context.RewritePath("~/blog-details.html", false);
+  if (InJson("services.json", slug) || InJson("blogs.json", slug))
+    Context.RewritePath("~/slug-router.aspx", false); // router keeps the clean URL and fills canonical/og:url
 }
 </script>

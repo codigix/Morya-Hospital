@@ -45,6 +45,17 @@ http.createServer((req, res) => {
     else if (/^\/blog\.html\/[^\/]+\.html$/.test(p)) file = path.join(root, 'blog-details.html');
     else { res.writeHead(404, { 'Content-Type': 'text/plain' }); return res.end('Cannot GET ' + p); }
   }
+  if (path.basename(file) === 'blog-details.html' || path.basename(file) === 'service-details.html') {
+    // same as slug-router.aspx on the live server: put the real page URL in canonical / og:url
+    const m = p.match(/^\/([^\/]+)\.html$/);
+    let html = fs.readFileSync(file, 'utf8');
+    const origin = 'http://' + (req.headers.host || 'localhost');
+    const real = m && origin + '/' + m[1] + '.html';
+    if (m && path.basename(file) === 'service-details.html' && m[1] !== 'service-details') html = html.replace('id="metaCanonical" href=""', 'id="metaCanonical" href="' + real + '"').replace('id="ogUrl" content=""', 'id="ogUrl" content="' + real + '"');
+    else if (m && m[1] !== 'blog-details' && m[1] !== 'service-details') html = html.split('https://morayamultispecialitycharitablehospital.com/blog-details.html').join(real);
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+    return res.end(html);
+  }
   res.writeHead(200, { 'Content-Type': types[path.extname(file).toLowerCase()] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
 }).listen(port, () => console.log('Dev server: http://localhost:' + port));

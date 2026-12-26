@@ -26,7 +26,13 @@ void Page_Load(object sender, EventArgs e) {
   if (page != null) {
     Response.StatusCode = 200;
     Response.ContentType = "text/html; charset=utf-8";
-    Response.WriteFile(Server.MapPath("~/" + page));
+    // canonical / og:url placeholders -> the real page URL (also visible to crawlers that skip JavaScript)
+    string html = File.ReadAllText(Server.MapPath("~/" + page), System.Text.Encoding.UTF8);
+    string real = Request.Url.GetLeftPart(UriPartial.Authority) + "/" + m.Groups[1].Value + ".html";
+    html = html.Replace("https://morayamultispecialitycharitablehospital.com/blog-details.html", real)
+               .Replace("id=\"metaCanonical\" href=\"\"", "id=\"metaCanonical\" href=\"" + real + "\"")
+               .Replace("id=\"ogUrl\" content=\"\"", "id=\"ogUrl\" content=\"" + real + "\"");
+    Response.Write(html);
   } else {
     Response.StatusCode = 404;
     Response.ContentType = "text/html; charset=utf-8";
